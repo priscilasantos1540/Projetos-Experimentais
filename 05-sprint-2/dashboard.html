@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | EduMetrics AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="pagina-dashboard">
+
+  <aside class="sidebar">
+
+    <a href="index.html" class="logo">
+      ✦ EduMetrics <span>AI</span>
+    </a>
+
+    <p class="menu-titulo">MENU PRINCIPAL</p>
+
+    <nav class="menu-lateral">
+      <a href="dashboard.html" class="ativo">▦ Dashboard</a>
+      <a href="disciplinas.html">▤ Minhas disciplinas</a>
+      <a href="notas.html">▥ Minhas notas</a>
+      <a href="analise.html">✦ Análise inteligente</a>
+      <a href="plano.html">▣ Plano de estudos</a>
+      <a href="relatorios.html">▧ Relatórios</a>
+      <a href="perfil.html">◉ Meu perfil</a>
+    </nav>
+
+    <a href="login.html" class="sair">↪ Sair</a>
+
+  </aside>
+
+  <main class="conteudo-dashboard">
+
+    <header class="topo-dashboard">
+      <div>
+        <h1>Dashboard</h1>
+        <p>Acompanhe seu desempenho acadêmico.</p>
+      </div>
+      <div class="avatar" id="avatarDashboard">EM</div>
+    </header>
+
+    <section class="boas-vindas">
+      <div>
+        <h2 id="saudacaoDashboard">Olá, estudante!</h2>
+        <p>Vamos acompanhar sua evolução acadêmica?</p>
+      </div>
+      <span>✦ EduMetrics AI</span>
+    </section>
+
+    <section class="indicadores">
+
+      <article class="indicador">
+        <span>Disciplinas cadastradas</span>
+        <strong id="totalDisciplinas">0</strong>
+      </article>
+
+      <article class="indicador">
+        <span>Média geral (0 a 10)</span>
+        <strong id="mediaGeral">—</strong>
+      </article>
+
+      <article class="indicador">
+        <span>Dentro da meta</span>
+        <strong id="dentroMeta">0</strong>
+      </article>
+
+      <article class="indicador">
+        <span>Abaixo da meta</span>
+        <strong id="abaixoMeta">0</strong>
+      </article>
+
+    </section>
+
+    <section class="atalhos-dashboard">
+
+      <a href="disciplinas.html" class="botao-dashboard">
+        + Nova disciplina
+      </a>
+
+      <a href="notas.html" class="botao-dashboard">
+        + Registrar nota
+      </a>
+
+      <a href="analise.html" class="botao-dashboard secundario">
+        ✦ Gerar análise inteligente
+      </a>
+
+    </section>
+
+    <div class="grade-dashboard-final">
+
+      <section class="painel-dashboard">
+
+        <h3>Desempenho por disciplina</h3>
+        <p>Comparação das médias em porcentagem.</p>
+
+        <div id="graficoDisciplinas" class="grafico-relatorio"></div>
+
+      </section>
+
+      <section class="painel-dashboard">
+
+        <h3>✦ Resumo inteligente</h3>
+
+        <div id="resumoAcademico" class="resumo-dinamico"></div>
+
+        <a href="analise.html" class="botao-dashboard secundario">
+          Ver análise completa
+        </a>
+
+      </section>
+
+    </div>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <h3>Evolução das notas</h3>
+      <p>Média percentual das avaliações por data.</p>
+
+      <div id="evolucaoDashboard" class="grafico-evolucao"></div>
+
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <h3>Minhas disciplinas</h3>
+
+      <div class="tabela-responsiva">
+
+        <table>
+          <thead>
+            <tr>
+              <th>Disciplina</th>
+              <th>Média atual</th>
+              <th>Meta</th>
+              <th>Situação</th>
+            </tr>
+          </thead>
+
+          <tbody id="tabelaDisciplinas"></tbody>
+        </table>
+
+      </div>
+
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <h3>Últimas avaliações</h3>
+
+      <div class="tabela-responsiva">
+
+        <table>
+          <thead>
+            <tr>
+              <th>Avaliação</th>
+              <th>Disciplina</th>
+              <th>Data</th>
+              <th>Nota</th>
+            </tr>
+          </thead>
+
+          <tbody id="ultimasAvaliacoes"></tbody>
+        </table>
+
+      </div>
+
+    </section>
+
+    <section class="painel-dashboard">
+
+      <h3>Meu progresso de estudos</h3>
+
+      <p id="resumoTarefas"></p>
+
+      <div class="trilha progresso-estudos">
+        <div id="barraTarefasDashboard"></div>
+      </div>
+
+      <a href="plano.html" class="botao-dashboard secundario">
+        Acessar plano de estudos
+      </a>
+
+    </section>
+
+    <p class="rodape-relatorio">
+      EduMetrics AI — Projeto acadêmico demonstrativo.
+    </p>
+
+  </main>
+
+</body>
+
+</html>

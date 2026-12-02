@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | EduMetrics AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="pagina-cadastro">
+
+  <header class="cabecalho">
+    <a href="index.html" class="logo">
+      ✦ EduMetrics <span>AI</span>
+    </a>
+    <nav>
+      <a href="index.html">Voltar ao início</a>
+    </nav>
+  </header>
+
+  <main class="cadastro-container">
+    <section class="cadastro-card">
+
+      <div class="cadastro-titulo">
+        <div class="cadastro-icone">✦</div>
+        <h1>Bem-vindo de volta!</h1>
+        <p>Entre para acompanhar sua evolução acadêmica.</p>
+      </div>
+
+      <form id="formLogin" novalidate>
+        <div class="campo">
+          <label for="loginEmail">E-mail</label>
+          <input type="email" id="loginEmail" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+        </div>
+
+        <div class="campo">
+          <label for="loginSenha">Senha</label>
+          <input type="password" id="loginSenha" placeholder="Digite sua senha" autocomplete="current-password" required>
+        </div>
+
+        <p id="mensagemLogin" class="mensagem-formulario" role="status" aria-live="polite"></p>
+
+        <button type="submit" class="botao-cadastrar">
+          Entrar
+        </button>
+      </form>
+
+      <p class="cadastro-rodape">
+        Ainda não tem uma conta?
+        <a href="cadastro.html">Cadastre-se</a>
+      </p>
+
+      <p class="aviso-prototipo">
+        Acesso demonstrativo: use qualquer e-mail válido
+        e uma senha com pelo menos 8 caracteres.
+        Não utilize uma senha real.
+      </p>
+
+    </section>
+  </main>
+
+</body>
+
+</html>

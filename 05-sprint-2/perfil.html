@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Perfil | EduMetrics AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="pagina-dashboard">
+
+  <aside class="sidebar">
+
+    <a href="index.html" class="logo">
+      ✦ EduMetrics <span>AI</span>
+    </a>
+
+    <p class="menu-titulo">MENU PRINCIPAL</p>
+
+    <nav class="menu-lateral">
+      <a href="dashboard.html">▦ Dashboard</a>
+      <a href="disciplinas.html">▤ Minhas disciplinas</a>
+      <a href="notas.html">▥ Minhas notas</a>
+      <a href="analise.html">✦ Análise inteligente</a>
+      <a href="plano.html">▣ Plano de estudos</a>
+      <a href="relatorios.html">▧ Relatórios</a>
+      <a href="perfil.html" class="ativo">◉ Meu perfil</a>
+    </nav>
+
+    <a href="login.html" class="sair">↪ Sair</a>
+
+  </aside>
+
+  <main class="conteudo-dashboard">
+
+    <header class="topo-dashboard">
+      <div>
+        <h1>Meu perfil</h1>
+        <p>Gerencie suas informações e preferências.</p>
+      </div>
+      <div class="avatar">EM</div>
+    </header>
+
+    <section class="perfil-banner">
+
+      <div class="avatar-perfil" id="avatarPerfil">EM</div>
+
+      <div>
+        <h2 id="nomePerfil">Estudante</h2>
+        <p id="emailPerfil">E-mail não informado</p>
+        <p id="cursoPerfil">Curso não informado</p>
+        <span class="perfil-etiqueta">Estudante universitário</span>
+      </div>
+
+    </section>
+
+    <section class="indicadores">
+
+      <article class="indicador">
+        <span>Disciplinas cadastradas</span>
+        <strong id="perfilDisciplinas">0</strong>
+      </article>
+
+      <article class="indicador">
+        <span>Avaliações registradas</span>
+        <strong id="perfilAvaliacoes">0</strong>
+      </article>
+
+      <article class="indicador">
+        <span>Tarefas de estudo</span>
+        <strong id="perfilTarefas">0</strong>
+      </article>
+
+      <article class="indicador">
+        <span>Tarefas concluídas</span>
+        <strong id="perfilConcluidas">0</strong>
+      </article>
+
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <h3>Informações pessoais</h3>
+      <p>Atualize seus dados acadêmicos.</p>
+
+      <form id="formPerfil">
+
+        <div class="grade-formulario">
+
+          <div class="campo">
+            <label for="editarNome">Nome completo</label>
+            <input type="text" id="editarNome" placeholder="Seu nome completo" required>
+          </div>
+
+          <div class="campo">
+            <label for="editarEmail">E-mail</label>
+            <input type="email" id="editarEmail" placeholder="seuemail@exemplo.com" required>
+          </div>
+
+          <div class="campo">
+            <label for="editarCurso">Curso universitário</label>
+            <input type="text" id="editarCurso" placeholder="Ex.: Sistemas de Informação">
+          </div>
+
+          <div class="campo">
+            <label for="editarInstituicao">Instituição de ensino</label>
+            <input type="text" id="editarInstituicao" placeholder="Ex.: IFNMG">
+          </div>
+
+        </div>
+
+        <p id="mensagemPerfil" class="mensagem-formulario" role="status"></p>
+
+        <div class="acoes-formulario">
+          <button type="submit" class="botao-cadastrar">
+            Salvar alterações
+          </button>
+        </div>
+
+      </form>
+
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <h3>Segurança e acesso</h3>
+
+      <div class="configuracao-perfil">
+        <div>
+          <h4>Alteração de senha</h4>
+          <p>Indisponível na versão demonstrativa.</p>
+        </div>
+
+        <button class="botao-desativado" disabled>
+          Alterar senha
+        </button>
+      </div>
+
+      <div class="configuracao-perfil">
+        <div>
+          <h4>Encerrar acesso</h4>
+          <p>Retorne à página de login.</p>
+        </div>
+
+        <button id="sairPerfil" class="botao-editar">
+          Sair
+        </button>
+      </div>
+
+    </section>
+
+    <section class="painel-dashboard zona-perigo">
+
+      <h3>Excluir meus dados</h3>
+
+      <p>
+        Esta ação excluirá permanentemente as informações
+        do perfil, disciplinas, avaliações e tarefas
+        armazenadas neste navegador.
+      </p>
+
+      <button id="excluirConta" class="botao-excluir-conta">
+        Excluir todos os meus dados
+      </button>
+
+    </section>
+
+    <p class="rodape-relatorio">
+      EduMetrics AI — Projeto acadêmico demonstrativo.
+    </p>
+
+  </main>
+
+</body>
+
+</html>

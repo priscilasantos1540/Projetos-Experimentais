@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minhas Notas | EduMetrics AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="pagina-dashboard">
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">✦ EduMetrics <span>AI</span></a>
+
+    <p class="menu-titulo">MENU PRINCIPAL</p>
+    <nav class="menu-lateral">
+      <a href="dashboard.html">▦ Dashboard</a>
+      <a href="disciplinas.html">▤ Minhas disciplinas</a>
+      <a href="notas.html" class="ativo">▥ Minhas notas</a>
+      <a href="analise.html">✦ Análise inteligente</a>
+      <a href="plano.html">▣ Plano de estudos</a>
+      <a href="relatorios.html">▧ Relatórios</a>
+      <a href="perfil.html">◉ Meu perfil</a>
+    </nav>
+
+    <a href="login.html" class="sair">↪ Sair</a>
+  </aside>
+
+  <main class="conteudo-dashboard">
+    <header class="topo-dashboard">
+      <div>
+        <h1>Minhas avaliações e notas</h1>
+        <p>Registre suas avaliações e acompanhe suas médias.</p>
+      </div>
+      <div class="avatar">EM</div>
+    </header>
+
+    <section class="painel-dashboard painel-disciplinas">
+      <h3 id="tituloAvaliacao">Cadastrar avaliação</h3>
+      <p>Preencha os dados da avaliação.</p>
+
+      <form id="formAvaliacao">
+        <input type="hidden" id="avaliacaoId">
+
+        <div class="grade-formulario">
+          <div class="campo">
+            <label for="avaliacaoDisciplina">Disciplina</label>
+            <select id="avaliacaoDisciplina" required></select>
+          </div>
+
+          <div class="campo">
+            <label for="avaliacaoTitulo">Título da avaliação</label>
+            <input id="avaliacaoTitulo" type="text" placeholder="Ex.: Prova 1" required>
+          </div>
+
+          <div class="campo">
+            <label for="avaliacaoTipo">Tipo</label>
+            <select id="avaliacaoTipo">
+              <option>Prova</option>
+              <option>Trabalho</option>
+              <option>Atividade</option>
+              <option>Seminário</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="avaliacaoData">Data</label>
+            <input id="avaliacaoData" type="date" required>
+          </div>
+
+          <div class="campo">
+            <label for="notaObtida">Nota obtida</label>
+            <input id="notaObtida" type="number" min="0" step="any" required>
+          </div>
+
+          <div class="campo">
+            <label for="notaMaxima">Nota máxima</label>
+            <input id="notaMaxima" type="number" min="0.01" step="any" required>
+          </div>
+
+          <div class="campo">
+            <label for="pesoAvaliacao">Peso (padrão: 1)</label>
+            <input id="pesoAvaliacao" type="number" min="0.01" step="any" value="1" required>
+          </div>
+
+          <div class="campo">
+            <label for="conteudoAvaliacao">Conteúdo avaliado</label>
+            <input id="conteudoAvaliacao" type="text" placeholder="Ex.: Normalização de dados">
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="feedbackAvaliacao">Observações ou feedback do professor</label>
+          <textarea id="feedbackAvaliacao" rows="3" placeholder="Digite as observações recebidas..."></textarea>
+        </div>
+
+        <p id="mensagemAvaliacao" class="mensagem-formulario" role="status" aria-live="polite"></p>
+
+        <div class="acoes-formulario">
+          <button type="submit" class="botao-cadastrar">
+            Salvar avaliação
+          </button>
+          <button type="button" id="cancelarAvaliacao" class="botao-cancelar" hidden>
+            Cancelar edição
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+      <h3>Médias por disciplina</h3>
+      <p>Médias calculadas a partir das avaliações cadastradas.</p>
+      <div id="mediasDisciplinas" class="medias-grid"></div>
+    </section>
+
+    <section class="painel-dashboard">
+      <h3>Avaliações cadastradas</h3>
+      <div class="tabela-responsiva">
+        <table>
+          <thead>
+            <tr>
+              <th>Disciplina</th>
+              <th>Avaliação</th>
+              <th>Data</th>
+              <th>Nota</th>
+              <th>Peso</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="listaAvaliacoes"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

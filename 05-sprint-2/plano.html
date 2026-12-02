@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plano de Estudos | EduMetrics AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="pagina-dashboard">
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">
+      ✦ EduMetrics <span>AI</span>
+    </a>
+
+    <p class="menu-titulo">MENU PRINCIPAL</p>
+
+    <nav class="menu-lateral">
+      <a href="dashboard.html">▦ Dashboard</a>
+      <a href="disciplinas.html">▤ Minhas disciplinas</a>
+      <a href="notas.html">▥ Minhas notas</a>
+      <a href="analise.html">✦ Análise inteligente</a>
+      <a href="plano.html" class="ativo">▣ Plano de estudos</a>
+      <a href="relatorios.html">▧ Relatórios</a>
+      <a href="perfil.html">◉ Meu perfil</a>
+    </nav>
+
+    <a href="login.html" class="sair">↪ Sair</a>
+  </aside>
+
+  <main class="conteudo-dashboard">
+
+    <header class="topo-dashboard">
+      <div>
+        <h1>Meu plano de estudos</h1>
+        <p>Organize sua rotina e acompanhe seu progresso.</p>
+      </div>
+      <div class="avatar">EM</div>
+    </header>
+
+    <section class="boas-vindas">
+      <div>
+        <h2>Pequenos passos, grandes resultados!</h2>
+        <p>Planeje seus estudos e mantenha o foco nos seus objetivos.</p>
+      </div>
+      <span>✦ EduMetrics AI</span>
+    </section>
+
+    <section class="indicadores indicadores-plano">
+
+      <article class="indicador">
+        <span>Total de tarefas</span>
+        <strong id="totalTarefas">0</strong>
+      </article>
+
+      <article class="indicador">
+        <span>Tarefas pendentes</span>
+        <strong id="tarefasPendentes">0</strong>
+      </article>
+
+      <article class="indicador">
+        <span>Tarefas concluídas</span>
+        <strong id="tarefasConcluidas">0</strong>
+      </article>
+
+      <article class="indicador">
+        <span>Progresso</span>
+        <strong id="progressoEstudos">0%</strong>
+      </article>
+
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+      <h3>Seu progresso de estudos</h3>
+
+      <div class="trilha progresso-estudos">
+        <div id="barraEstudos" class="progresso"></div>
+      </div>
+
+      <p id="textoProgresso">Nenhuma tarefa cadastrada.</p>
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <h3 id="tituloTarefa">Nova tarefa de estudo</h3>
+      <p>Defina o que você precisa estudar.</p>
+
+      <form id="formTarefa">
+
+        <input type="hidden" id="tarefaId">
+
+        <div class="grade-formulario">
+
+          <div class="campo">
+            <label for="nomeTarefa">Título da tarefa</label>
+            <input type="text" id="nomeTarefa" placeholder="Ex.: Revisar comandos SQL" required>
+          </div>
+
+          <div class="campo">
+            <label for="disciplinaTarefa">Disciplina</label>
+            <select id="disciplinaTarefa" required></select>
+          </div>
+
+          <div class="campo">
+            <label for="dataTarefa">Prazo</label>
+            <input type="date" id="dataTarefa" required>
+          </div>
+
+          <div class="campo">
+            <label for="prioridadeTarefa">Prioridade</label>
+            <select id="prioridadeTarefa">
+              <option value="Baixa">Baixa</option>
+              <option value="Média" selected>Média</option>
+              <option value="Alta">Alta</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="campo">
+          <label for="descricaoTarefa">Descrição</label>
+          <textarea id="descricaoTarefa" rows="3" placeholder="Descreva o que pretende estudar..."></textarea>
+        </div>
+
+        <p id="mensagemTarefa" class="mensagem-formulario" role="status"></p>
+
+        <div class="acoes-formulario">
+          <button type="submit" class="botao-cadastrar">
+            Salvar tarefa
+          </button>
+
+          <button type="button" id="cancelarTarefa" class="botao-cancelar" hidden>
+            Cancelar edição
+          </button>
+        </div>
+
+      </form>
+
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <h3>✦ Sugestões inteligentes de estudo</h3>
+      <p>Prioridades sugeridas com base nas suas médias.</p>
+
+      <div id="sugestoesPlano" class="sugestoes-plano"></div>
+
+      <p class="aviso-prototipo">
+        Sugestões automatizadas por regras, sem uso de API de IA.
+      </p>
+
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <h3>Tarefas pendentes</h3>
+      <div id="listaPendentes" class="lista-tarefas"></div>
+
+    </section>
+
+    <section class="painel-dashboard">
+
+      <h3>Tarefas concluídas</h3>
+      <div id="listaConcluidas" class="lista-tarefas"></div>
+
+    </section>
+
+  </main>
+</body>
+
+</html>

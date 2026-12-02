@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Análise Inteligente | EduMetrics AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="pagina-dashboard">
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">
+      ✦ EduMetrics <span>AI</span>
+    </a>
+
+    <p class="menu-titulo">MENU PRINCIPAL</p>
+
+    <nav class="menu-lateral">
+      <a href="dashboard.html">▦ Dashboard</a>
+      <a href="disciplinas.html">▤ Minhas disciplinas</a>
+      <a href="notas.html">▥ Minhas notas</a>
+      <a href="analise.html" class="ativo">✦ Análise inteligente</a>
+      <a href="plano.html">▣ Plano de estudos</a>
+      <a href="relatorios.html">▧ Relatórios</a>
+      <a href="perfil.html">◉ Meu perfil</a>
+    </nav>
+
+    <a href="login.html" class="sair">↪ Sair</a>
+  </aside>
+
+  <main class="conteudo-dashboard">
+
+    <header class="topo-dashboard">
+      <div>
+        <h1>Análise Inteligente ✦</h1>
+        <p>
+          Transforme seus resultados acadêmicos
+          em orientações para melhorar seus estudos.
+        </p>
+      </div>
+      <div class="avatar">EM</div>
+    </header>
+
+    <section class="boas-vindas">
+      <div>
+        <h2>Descubra como evoluir nos estudos</h2>
+        <p>
+          Analise suas notas, identifique prioridades
+          e receba sugestões de melhoria.
+        </p>
+      </div>
+      <span>✦ EduMetrics AI</span>
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+      <h3>Gerar análise acadêmica</h3>
+      <p>
+        Escolha uma disciplina específica ou analise
+        seu desempenho geral.
+      </p>
+
+      <div class="campo campo-analise">
+        <label for="disciplinaAnalise">Selecione a análise</label>
+        <select id="disciplinaAnalise">
+          <option value="geral">Análise geral</option>
+        </select>
+      </div>
+
+      <button id="gerarAnalise" class="botao-cadastrar">
+        ✦ Gerar análise
+      </button>
+
+      <p class="aviso-prototipo">
+        Análise demonstrativa baseada em regras e
+        nas avaliações cadastradas neste navegador.
+        Nenhum dado é enviado para uma API de IA.
+      </p>
+    </section>
+
+    <section id="resultadoAnalise" class="resultado-analise" hidden>
+
+      <div class="cabecalho-resultado">
+        <h2>Seu relatório de desempenho</h2>
+        <p id="subtituloAnalise"></p>
+      </div>
+
+      <div class="analise-grid">
+
+        <article class="card-analise">
+          <div class="analise-icone">📊</div>
+          <h3>Resumo do desempenho</h3>
+          <div id="resumoAnalise"></div>
+        </article>
+
+        <article class="card-analise">
+          <div class="analise-icone">🏆</div>
+          <h3>Melhores resultados</h3>
+          <div id="melhoresResultados"></div>
+        </article>
+
+        <article class="card-analise">
+          <div class="analise-icone">⚠️</div>
+          <h3>Pontos de atenção</h3>
+          <div id="pontosAtencao"></div>
+        </article>
+
+        <article class="card-analise">
+          <div class="analise-icone">📈</div>
+          <h3>Evolução das notas</h3>
+          <div id="evolucaoNotas"></div>
+        </article>
+
+        <article class="card-analise">
+          <div class="analise-icone">💡</div>
+          <h3>Recomendações de estudo</h3>
+          <div id="recomendacoesEstudo"></div>
+        </article>
+
+        <article class="card-analise">
+          <div class="analise-icone">📚</div>
+          <h3>Plano de melhoria</h3>
+          <div id="planoMelhoria"></div>
+        </article>
+
+      </div>
+
+      <p class="nota-analise">
+        Os resultados numéricos são calculados a partir
+        das avaliações registradas. As sugestões são
+        interpretações automatizadas, não diagnósticos
+        de aprendizagem nem garantias de aprovação.
+      </p>
+
+
+    </section>
+
+  </main>
+</body>
+
+</html>

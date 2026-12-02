@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minhas Disciplinas | EduMetrics AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="pagina-dashboard">
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">
+      ✦ EduMetrics <span>AI</span>
+    </a>
+
+    <p class="menu-titulo">MENU PRINCIPAL</p>
+
+    <nav class="menu-lateral">
+      <a href="dashboard.html">▦ Dashboard</a>
+      <a href="disciplinas.html" class="ativo">▤ Minhas disciplinas</a>
+      <a href="notas.html">▥ Minhas notas</a>
+      <a href="analise.html">✦ Análise inteligente</a>
+      <a href="plano.html">▣ Plano de estudos</a>
+      <a href="relatorios.html">▧ Relatórios</a>
+      <a href="perfil.html">◉ Meu perfil</a>
+    </nav>
+
+    <a href="login.html" class="sair">↪ Sair</a>
+  </aside>
+
+  <main class="conteudo-dashboard">
+
+    <header class="topo-dashboard">
+      <div>
+        <h1>Minhas disciplinas</h1>
+        <p>Organize as disciplinas do seu curso.</p>
+      </div>
+      <div class="avatar">EM</div>
+    </header>
+
+    <section class="painel-dashboard painel-disciplinas">
+      <h3 id="tituloFormulario">Cadastrar disciplina</h3>
+      <p>Preencha os dados abaixo.</p>
+
+      <form id="formDisciplina">
+        <input type="hidden" id="disciplinaId">
+
+        <div class="grade-formulario">
+          <div class="campo">
+            <label for="nomeDisciplina">Nome da disciplina</label>
+            <input type="text" id="nomeDisciplina" placeholder="Ex.: Banco de Dados II" required>
+          </div>
+
+          <div class="campo">
+            <label for="periodoDisciplina">Período letivo</label>
+            <input type="text" id="periodoDisciplina" placeholder="Ex.: 2026/2" required>
+          </div>
+
+          <div class="campo">
+            <label for="escalaDisciplina">Escala de notas</label>
+            <select id="escalaDisciplina">
+              <option value="10">0 a 10</option>
+              <option value="100">0 a 100</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="metaDisciplina">Média mínima para aprovação</label>
+            <input type="number" id="metaDisciplina" min="0" max="10" step="0.01" placeholder="Ex.: 6" required>
+          </div>
+        </div>
+
+        <p id="mensagemDisciplina" class="mensagem-formulario" role="status" aria-live="polite"></p>
+
+        <div class="acoes-formulario">
+          <button type="submit" class="botao-cadastrar">
+            Salvar disciplina
+          </button>
+          <button type="button" id="cancelarEdicao" class="botao-cancelar" hidden>
+            Cancelar edição
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <section class="painel-dashboard">
+      <h3>Disciplinas cadastradas</h3>
+      <p>Gerencie suas disciplinas acadêmicas.</p>
+
+      <div class="tabela-responsiva">
+        <table>
+          <thead>
+            <tr>
+              <th>Disciplina</th>
+              <th>Período</th>
+              <th>Escala</th>
+              <th>Meta</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="listaDisciplinas"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+</body>
+
+</html>

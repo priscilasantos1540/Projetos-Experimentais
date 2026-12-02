@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relatórios | EduMetrics AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="pagina-dashboard">
+
+  <aside class="sidebar">
+    <a href="index.html" class="logo">
+      ✦ EduMetrics <span>AI</span>
+    </a>
+
+    <p class="menu-titulo">MENU PRINCIPAL</p>
+
+    <nav class="menu-lateral">
+      <a href="dashboard.html">▦ Dashboard</a>
+      <a href="disciplinas.html">▤ Minhas disciplinas</a>
+      <a href="notas.html">▥ Minhas notas</a>
+      <a href="analise.html">✦ Análise inteligente</a>
+      <a href="plano.html">▣ Plano de estudos</a>
+      <a href="relatorios.html" class="ativo">▧ Relatórios</a>
+      <a href="perfil.html">◉ Meu perfil</a>
+    </nav>
+
+    <a href="login.html" class="sair">↪ Sair</a>
+  </aside>
+
+  <main class="conteudo-dashboard" id="relatorioAcademico">
+
+    <header class="topo-dashboard">
+      <div>
+        <h1>Relatórios acadêmicos</h1>
+        <p>Visualize e exporte seu desempenho acadêmico.</p>
+      </div>
+      <div class="avatar">EM</div>
+    </header>
+
+    <section class="boas-vindas">
+      <div>
+        <h2>Seu desempenho em detalhes</h2>
+        <p>Acompanhe seus resultados e sua evolução.</p>
+      </div>
+      <span>✦ EduMetrics AI</span>
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <div class="titulo-painel">
+        <div>
+          <h3>Relatório de desempenho</h3>
+          <p id="dataRelatorio"></p>
+        </div>
+
+        <button id="exportarPDF" class="botao-exportar">
+          ↓ Exportar PDF
+        </button>
+      </div>
+
+      <div class="campo filtro-relatorio">
+        <label for="filtroRelatorio">Selecionar disciplina</label>
+
+        <select id="filtroRelatorio">
+          <option value="geral">Todas as disciplinas</option>
+        </select>
+      </div>
+
+    </section>
+
+    <section class="indicadores">
+
+      <article class="indicador">
+        <span>Disciplinas</span>
+        <strong id="relTotalDisciplinas">0</strong>
+      </article>
+
+      <article class="indicador">
+        <span>Avaliações realizadas</span>
+        <strong id="relTotalAvaliacoes">0</strong>
+      </article>
+
+      <article class="indicador">
+        <span>Média geral (0 a 10)</span>
+        <strong id="relMediaGeral">—</strong>
+      </article>
+
+      <article class="indicador">
+        <span>Abaixo da meta</span>
+        <strong id="relAbaixoMeta">0</strong>
+      </article>
+
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <h3>Desempenho por disciplina</h3>
+      <p>Comparação das médias em escala percentual.</p>
+
+      <div id="graficoRelatorio" class="grafico-relatorio"></div>
+
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <h3>Evolução das notas</h3>
+      <p>Média percentual das avaliações por data.</p>
+
+      <div id="graficoEvolucao" class="grafico-evolucao"></div>
+
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <h3>Resumo por disciplina</h3>
+
+      <div class="tabela-responsiva">
+        <table>
+          <thead>
+            <tr>
+              <th>Disciplina</th>
+              <th>Avaliações</th>
+              <th>Média</th>
+              <th>Meta</th>
+              <th>Situação</th>
+            </tr>
+          </thead>
+
+          <tbody id="tabelaRelatorio"></tbody>
+        </table>
+      </div>
+
+    </section>
+
+    <section class="painel-dashboard painel-disciplinas">
+
+      <h3>Disciplinas que precisam de atenção</h3>
+
+      <div id="alertasRelatorio"></div>
+
+    </section>
+
+    <section class="painel-dashboard">
+
+      <h3>✦ Recomendações de estudo</h3>
+
+      <div id="recomendacoesRelatorio"></div>
+
+      <p class="aviso-prototipo">
+        Recomendações automatizadas por regras.
+        Não representam diagnóstico pedagógico
+        nem garantia de aprovação.
+      </p>
+
+    </section>
+
+    <p class="rodape-relatorio">
+      Relatório gerado pelo EduMetrics AI —
+      Projeto acadêmico demonstrativo.
+    </p>
+
+  </main>
+
+</body>
+
+</html>

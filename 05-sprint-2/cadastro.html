@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro | EduMetrics AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body class="pagina-cadastro">
+
+  <header class="cabecalho">
+    <a href="index.html" class="logo">
+      ✦ EduMetrics <span>AI</span>
+    </a>
+    <nav>
+      <a href="index.html">Voltar ao início</a>
+    </nav>
+  </header>
+
+  <main class="cadastro-container">
+    <section class="cadastro-card">
+      <div class="cadastro-titulo">
+        <div class="cadastro-icone">✦</div>
+        <h1>Crie sua conta</h1>
+        <p>
+          Comece a acompanhar seu desempenho
+          acadêmico com o EduMetrics AI.
+        </p>
+      </div>
+
+      <form id="formCadastro" novalidate>
+        <div class="campo">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" placeholder="Digite seu nome completo" autocomplete="name" required>
+        </div>
+
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seuemail@exemplo.com" autocomplete="email" required>
+        </div>
+
+        <div class="campo">
+          <label for="curso">Curso universitário (opcional)</label>
+          <input type="text" id="curso" placeholder="Ex.: Sistemas de Informação">
+        </div>
+
+        <div class="campo">
+          <label for="senha">Senha</label>
+          <input type="password" id="senha" placeholder="Mínimo de 8 caracteres" autocomplete="new-password" required>
+        </div>
+
+        <div class="campo">
+          <label for="confirmarSenha">Confirmar senha</label>
+          <input type="password" id="confirmarSenha" placeholder="Digite a senha novamente" autocomplete="new-password" required>
+        </div>
+
+        <p id="mensagemCadastro" class="mensagem-formulario" role="status" aria-live="polite"></p>
+
+        <button type="submit" class="botao-cadastrar">
+          Criar minha conta
+        </button>
+      </form>
+
+      <p class="cadastro-rodape">
+        Já tem uma conta?
+        <a href="login.html">Entrar</a>
+      </p>
+
+      <p class="aviso-prototipo">
+        Protótipo acadêmico: cadastro demonstrativo,
+        sem armazenamento de senhas.
+      </p>
+    </section>
+  </main>
+
+</body>
+
+</html>
