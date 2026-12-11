@@ -1,53 +1,72 @@
 # 7. Apresentação Final — EduMetrics AI
 
-**Data prevista:** 11/12/2026
+**Data da entrega final:** 11/12/2026
 
 ## Objetivo
 
-Apresentar o desenvolvimento do EduMetrics AI, demonstrando a proposta de solução, o MVP desenvolvido e os resultados obtidos durante a validação com usuários.
+Consolidar e apresentar os resultados do desenvolvimento do EduMetrics AI, demonstrando a proposta de solução, o MVP desenvolvido, as funcionalidades implementadas e os resultados obtidos durante a validação exploratória com usuários.
 
-## Estrutura da apresentação
+## Materiais da entrega final
 
-A apresentação final deverá contemplar:
+A entrega final do projeto foi organizada contemplando os seguintes materiais:
 
-### 1. Problema identificado
-Contextualização do problema investigado e apresentação dos resultados da validação inicial realizada com estudantes universitários.
+### 1. Relatório final
 
-### 2. Solução proposta
-Apresentação do EduMetrics AI, sua proposta de valor e os benefícios esperados para os estudantes.
+Documento que apresenta o desenvolvimento do projeto, a metodologia utilizada, as funcionalidades do MVP, os resultados da avaliação exploratória, os feedbacks dos participantes, as limitações identificadas e as considerações finais.
 
-### 3. Pitch Deck
-Elaboração de uma apresentação objetiva, respeitando o limite de até cinco minutos estabelecido pela professora.
+**Arquivo:** `relatorio-final.pdf`
 
-### 4. Demonstração prática
-Apresentação do funcionamento do MVP e demonstração das funcionalidades efetivamente implementadas.
+### 2. Demonstração em vídeo
 
-### 5. Resultados da validação
-Exposição dos testes realizados com usuários, dos feedbacks coletados e dos principais pontos identificados.
-
-### 6. Dificuldades e aprendizados
-Relato dos desafios enfrentados durante o desenvolvimento, dos aprendizados adquiridos e das melhorias que poderão ser realizadas.
-
-## Preparação para a banca
-
-Antes da apresentação, o grupo deverá conferir o funcionamento do protótipo, revisar os materiais, organizar a participação dos integrantes e ensaiar a apresentação.
-
-## Resultados
-
-Os resultados finais e as considerações sobre o desenvolvimento do projeto serão registrados após a realização da validação e da apresentação à banca.
-
----
-
-## Vídeo de apresentação do EduMetrics AI
-
-O vídeo apresenta o projeto EduMetrics AI, suas principais funcionalidades e uma demonstração prática do MVP desenvolvido pela equipe.
+Vídeo explicativo com apresentação do EduMetrics AI e demonstração prática das principais funcionalidades do MVP, respeitando o limite de até cinco minutos estabelecido pela professora.
 
 **Acesse o vídeo de apresentação:**
 
 [Assistir ao vídeo no Google Drive](https://drive.google.com/file/d/1Loiv6gPJEK0h0qU1fk01U0QJFy3vS3K5/view?usp=sharing)
 
-O acesso está configurado para visualização por qualquer pessoa que possua o link.
+### 3. MVP desenvolvido
+
+O protótipo reúne as funcionalidades propostas para apoiar o acompanhamento do desempenho acadêmico dos estudantes.
+
+Os arquivos do MVP e sua documentação técnica estão disponíveis na pasta `05-sprint-2` deste repositório.
+
+### 4. Validação exploratória
+
+A avaliação do protótipo contou com três participantes, que realizaram a exploração livre do sistema e registraram suas percepções, dificuldades e sugestões de melhorias.
+
+Os resultados foram analisados qualitativamente e incorporados ao relatório final.
+
+### 5. Organização e acompanhamento das atividades
+
+O quadro ágil do projeto foi utilizado para organizar as atividades, acompanhar o desenvolvimento das Sprints, registrar a validação e identificar melhorias futuras.
+
+## Resultados alcançados
+
+Ao longo do desenvolvimento do EduMetrics AI, a equipe realizou:
+
+- Investigação inicial do problema;
+- Elaboração do Business Model Canvas;
+- Planejamento e execução das Sprints;
+- Desenvolvimento do MVP;
+- Avaliação exploratória com três participantes;
+- Análise dos feedbacks e identificação de oportunidades de melhoria;
+- Documentação técnica e elaboração do relatório final;
+- Produção do vídeo explicativo e demonstração do protótipo.
+
+## Considerações finais
+
+A realização do projeto proporcionou à equipe a experiência prática de planejamento, desenvolvimento, validação e documentação de uma solução tecnológica.
+
+A avaliação do MVP permitiu identificar aspectos positivos, limitações técnicas e possibilidades de evolução do EduMetrics AI, contribuindo para o aprendizado dos integrantes sobre desenvolvimento de projetos de tecnologia e metodologias ágeis.
+
+---
 
 **Disciplina:** Projetos Experimentais  
 **Curso:** Sistemas de Informação — IFNMG  
 **Projeto:** EduMetrics AI
+
+**Integrantes:**
+- Luar Maria de Souza Queiroz
+- Luis Felipe Leal de Brito
+- Maria Luiza Trindade de Almeida
+- Priscila Santos de Sousa
