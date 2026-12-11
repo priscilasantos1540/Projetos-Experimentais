@@ -1,42 +1,58 @@
-# 6. Validação do MVP — Testes com Usuários
+# Resultados da Validação do MVP — EduMetrics AI
 
-**Data prevista:** 04/12/2026
+## 1. Apresentação
 
-## Objetivo
+A validação exploratória do MVP EduMetrics AI foi realizada com a participação de três pessoas, que receberam o protótipo em formato digital e tiveram liberdade para explorar suas telas e funcionalidades.
 
-Avaliar o funcionamento e a proposta de valor do MVP do EduMetrics AI por meio de testes com usuários, identificando dificuldades, pontos positivos e oportunidades de melhoria.
+Não foi estabelecido um roteiro obrigatório de tarefas. Após a exploração, os participantes registraram suas percepções, dificuldades e sugestões de melhorias em documentos de feedback.
 
-## Planejamento dos testes
+## 2. Aspectos positivos identificados
 
-A validação deverá contemplar:
+A análise qualitativa dos três documentos permitiu identificar os seguintes pontos positivos:
 
-- Apresentação do protótipo aos participantes;
-- Demonstração das funcionalidades disponíveis;
-- Observação da interação dos usuários com o sistema;
-- Coleta de opiniões e sugestões;
-- Identificação de dificuldades durante a utilização;
-- Registro dos pontos positivos e das melhorias sugeridas.
+- Interface considerada intuitiva, organizada e visualmente agradável.
+- Facilidade de navegação pelas principais telas.
+- Cadastro de disciplinas e registro de notas considerados simples.
+- Dashboard útil para visualizar informações sobre o desempenho acadêmico.
+- Análise inteligente reconhecida como um recurso relevante para identificar pontos de atenção.
+- Plano de estudos considerado útil para organização das atividades.
+- Relatórios com possibilidade de exportação em PDF, apontada como característica positiva.
 
-## Registros da validação
+## 3. Dificuldades e limitações identificadas
 
-Durante a realização dos testes, serão organizados:
+Os participantes também apontaram aspectos que podem ser aprimorados:
 
-- Registros dos testes realizados;
-- Capturas de tela, fotos ou vídeos, quando aplicável e autorizado;
-- Relatos e opiniões dos participantes;
-- Dificuldades identificadas;
-- Síntese dos feedbacks coletados.
+- Ausência de autenticação real no cadastro e login.
+- Necessidade de armazenamento persistente dos dados.
+- Dependência do preenchimento manual de disciplinas e avaliações.
+- Dificuldade inicial para interpretar alguns indicadores do dashboard.
+- Recomendações da análise inteligente limitadas a regras predefinidas.
+- Necessidade de maior clareza em algumas funcionalidades e informações.
 
-## Resultados
+## 4. Sugestões de melhorias
 
-Os resultados serão registrados após a realização dos testes. Nenhuma conclusão sobre a aceitação ou eficácia do MVP será antecipada nesta etapa.
+Entre as sugestões apresentadas, destacam-se:
 
-## Próximas etapas
+- Implementação de banco de dados e autenticação segura.
+- Inclusão de filtros por semestre e período.
+- Notificações e lembretes para atividades e prazos.
+- Personalização das análises de desempenho.
+- Melhorias visuais em algumas telas.
+- Possibilidade de inclusão de foto no perfil.
+- Aprimoramento dos relatórios e das funcionalidades de acompanhamento acadêmico.
 
-Após a validação, os feedbacks serão analisados para identificar possíveis correções e melhorias no protótipo, contribuindo para a preparação da apresentação final.
+## 5. Análise dos resultados
 
----
+De maneira geral, os feedbacks indicaram uma percepção positiva sobre a organização visual e a proposta funcional do EduMetrics AI.
 
-**Disciplina:** Projetos Experimentais  
-**Curso:** Sistemas de Informação — IFNMG  
-**Projeto:** EduMetrics AI
+As observações também evidenciaram limitações técnicas próprias da versão atual do protótipo, especialmente em relação ao armazenamento de dados, à autenticação e à personalização das análises.
+
+Por se tratar de uma avaliação exploratória com apenas três participantes, os resultados são qualitativos e não permitem generalizações sobre a população de estudantes universitários.
+
+## 6. Considerações finais
+
+A validação contribuiu para identificar pontos positivos, dificuldades e oportunidades de evolução do MVP EduMetrics AI.
+
+Os resultados obtidos servem como referência para o planejamento de futuras melhorias e para o amadurecimento da proposta de solução.
+
+A documentação desta etapa complementa o relatório final do projeto e registra os principais aprendizados obtidos durante a avaliação exploratória.
