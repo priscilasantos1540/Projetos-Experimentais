@@ -38,6 +38,16 @@ Os resultados finais e as considerações sobre o desenvolvimento do projeto ser
 
 ---
 
+## Vídeo de apresentação do EduMetrics AI
+
+O vídeo apresenta o projeto EduMetrics AI, suas principais funcionalidades e uma demonstração prática do MVP desenvolvido pela equipe.
+
+**Acesse o vídeo de apresentação:**
+
+[Assistir ao vídeo no Google Drive](https://drive.google.com/file/d/1Loiv6gPJEK0h0qU1fk01U0QJFy3vS3K5/view?usp=sharing)
+
+O acesso está configurado para visualização por qualquer pessoa que possua o link.
+
 **Disciplina:** Projetos Experimentais  
 **Curso:** Sistemas de Informação — IFNMG  
 **Projeto:** EduMetrics AI
